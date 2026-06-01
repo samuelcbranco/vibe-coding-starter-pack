@@ -1,0 +1,9 @@
+Launch sync notes
+
+Decision: keep the first release focused on the waitlist and payment flow.
+Samuel will draft the GitHub README by Friday.
+Ana owns the landing page copy due 06/07.
+We need to confirm Stripe test mode before launch.
+Risk: dependency on final logo assets could delay screenshots.
+Waiting on Bruno for pricing approval.
+Please follow up with the beta users tomorrow.

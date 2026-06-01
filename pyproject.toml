@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-coding-starter-pack"
+version = "0.1.0"
+description = "Three fast, useful coding projects: action mining, local search, and repo health reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Samuel" }]
+keywords = ["cli", "productivity", "search", "github", "repo-health"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Software Development",
+]
+
+[project.scripts]
+action-miner = "vibe_kit.action_miner:main"
+local-brain = "vibe_kit.local_brain:main"
+repo-health = "vibe_kit.repo_health:main"
+vibe-kit = "vibe_kit.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
